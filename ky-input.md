@@ -23,5 +23,13 @@ ky-input它（下面都用它替代）的作用是替代原生的html的input或
  - 绑定的值，字符串或者数字
 
 
+## event @submit
 
+- 如果运行回车键，永远不会触发
+- 如果存在可选中文未确认，也不会触发
 
+### event @submit params
+- 对象类型
+- 包含el和value
+- el 是input的html对象
+- value是当前input的值
