@@ -14,7 +14,7 @@ ky-input它（下面都用它替代）的作用是替代原生的html的input或
 ## props
 - type 
 - decimal 只有type为float时候才会生效，默认小数个数为2
-- regx 可接受的正则，默认是-1，也就是不生效。它是一个字符串，会出现在后面那个位置那里new RegExp(`${this.regx}`, "g")
+- regx 可接受的正则，默认是-1，也就是不生效。它是一个字符串，会出现在后面那个位置那里：new RegExp(`${this.regx}`, "g")
 - allowEnter 是否允许输入换行，某人否
 - keyBoard  key-board vnode  可输入的键盘ref，默认null，如果不设置的话，会触发其他key-board，如果有多个key-board，会触发多个key-board显示(这好像有问题!)
 - showZh 目前没有用到（应该会被抛弃）
