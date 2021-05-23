@@ -1,0 +1,27 @@
+# 输入框简叙
+ky-input它（下面都用它替代）的作用是替代原生的html的input或textarea标签，并且配合key-board进行使用。
+原生的input标签已经很好用了，为什么它会出现呢？
+首先要知道这个库，它提供的是自定义键盘的这个功能，如果使用原生的input，在input获取focus时候会触发系统自带的键盘并且无法屏蔽掉。所以自能自己模拟input标签。
+
+## props type
+- 这个不仅会显示对应的键盘，而且限制输入
+- 如果限制内容和你的不一样，可以使用regx，它会优先type来做内容输入
+- int
+- float
+- cn
+- en
+
+## props
+- type 
+- decimal 只有type为float时候才会生效，默认小数个数为2
+- regx 可接受的正则，默认是-1，也就是不生效
+- allowEnter 是否允许输入换行，某人否
+- keyBoard  key-board vnode  可输入的键盘ref，默认null，如果不设置的话，会触发其他key-board，如果有多个key-board，会触发多个key-board显示(这好像有问题!)
+- showZh 目前没有用到（应该会被抛弃）
+
+## v-model
+ - 绑定的值，字符串或者数字
+
+
+
+
