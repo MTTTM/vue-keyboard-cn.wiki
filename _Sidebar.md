@@ -1,3 +1,3 @@
-* navigation
 
-* [home](https://github.com/MTTTM/vue-keyboard-cn/wiki)首页
+* [首页](https://github.com/MTTTM/vue-keyboard-cn/wiki)
+* [input](https://github.com/MTTTM/vue-keyboard-cn/wiki/ky-input)
