@@ -8,3 +8,4 @@
 * [键盘简述](https://github.com/MTTTM/vue-keyboard-cn/wiki/key-board%E7%AE%80%E8%BF%B0)
 * [键盘的props和事件](https://github.com/MTTTM/vue-keyboard-cn/wiki/key-board-props%E5%92%8C%E4%BA%8B%E4%BB%B6)
 * [需要用到多少个键盘](https://github.com/MTTTM/vue-keyboard-cn/wiki/%E4%B8%80%E4%B8%AA%E9%A1%B9%E7%9B%AE%E5%BA%94%E8%AF%A5%E6%9C%89%E5%A4%9A%E5%B0%91key-board)
+* [input和键盘的通讯](https://github.com/MTTTM/vue-keyboard-cn/wiki/input%E5%92%8C%E9%94%AE%E7%9B%98%E9%80%9A%E8%AE%AF)
