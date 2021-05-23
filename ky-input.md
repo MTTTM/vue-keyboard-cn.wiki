@@ -25,7 +25,7 @@ ky-input它（下面都用它替代）的作用是替代原生的html的input或
 
 ## event @submit
 
-- 如果运行回车键，永远不会触发
+- 如果输入框允许`回车键`，submit事件永远不会触发
 - 如果存在可选中文未确认，也不会触发
 
 ### event @submit params
