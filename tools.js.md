@@ -3,17 +3,25 @@
 ### getIndexInArray
 
 - 传递参数: ”abcdef“,"b"
-- 返回:[{index:"1",text:"b"}]
+- 返回:
+```javascript 
+
+[{index:"1",text:"b"}]
+
+```
 
 ### getPingMatchObjKey
 - 传递参数:
   - 参数1： ”nihaoma“
   - 参数2：来之zh.js文件的`zhKeysArray`格式如:
-    `javascript
+    ```javascript
+
       ["chuang", "shuang", "zhuang", "chang", "cheng", "chong", "chuai"]
-   `
+
+   ```
 - 返回:
-   `javascript
+   ```javascript
+
       [
        {
          index: 0
@@ -28,49 +36,62 @@
         key: "ma"
        },
       ]
-    `
+
+    ```
 ### getFullPingMatchObjKey
 #### 测试1：
 - 传递参数:
   - 参数1： ”nihao“
   - 参数2：来之本地localstorage 格式如:
-    `javascript
+    ```javascript
+
       ["__$lastClearTime","nihao"]
-   `
+
+   ```
 - 返回:
-   `javascript
+   ```javascript
+
       [
        {
         index: 0
         key: "nihao"
        }
       ]
-    `
+
+    ```
 #### 测试2：
 - 传递参数:
   - 参数1： ”nihao“
   - 参数2：来之本地localstorage 格式如:
-    `javascript
+    ```javascript
+
       ["__$lastClearTime"]
-   `
+   ```
 - 返回:
-   `javascript
+   ````javascript
+
       []
-   `
+
+   ```
 ### wrapStringSingleItem
 - 参数: "你"
 - 返回:
-`javascript
+```javascript
+
  `<span class="vue-keyboard-text-item"  tabindex="0">你</span>`
-`
+
+```
     
 ### splitStringToArray
 #### 测试1
 - 参数:"1"
 - 返回:
-`javascript
+```javascript
+
  `<span class="vue-keyboard-text-item"  tabindex="0">1</span>`
-`
+
+```
+
 #### 测试2
 - 参数:get 4<img attr-img=""vue-keyboard-cn-emoji" class=" emoji-icon icon-wink" src="https://raw.githubusercontent.com/MTTTM/vue-keyboard-cn/main/src/dev/assets/images//person/6_wink.png" />1
 - 返回:
@@ -86,6 +107,7 @@
 - 参数:"0\r\n2"
 - 返回:
  ```javascript
+
     [
        '<span class="vue-keyboard-text-item"  tabindex="0">0</span>',
       '<br/>',
