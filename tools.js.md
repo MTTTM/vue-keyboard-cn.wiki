@@ -46,7 +46,7 @@
        }
       ]
     `
-#### 测试1：
+#### 测试2：
 - 传递参数:
   - 参数1： ”nihao“
   - 参数2：来之本地localstorage 格式如:
@@ -56,8 +56,27 @@
 - 返回:
    `javascript
       []
-    `
+   `
+### wrapStringSingleItem
+- 参数: "你"
+- 返回:
+`javascript
+ `<span class="vue-keyboard-text-item"  tabindex="0">你</span>`
+`
+    
 ### splitStringToArray
+#### 测试1
+- 参数:"1"
+- 返回:
+`javascript
+ `<span class="vue-keyboard-text-item"  tabindex="0">1</span>`
+`
+#### 测试2
+- 参数:
+- 返回:
+
+
+
 ### getElementIndexOnParent
 ### labelStringRemoveLabel
 ### labelStringRemoveLabelExceptImg
