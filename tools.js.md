@@ -2,7 +2,9 @@
 
 ### getIndexInArray
 
-- 传递参数: ”abcdef“,"b"
+- 传递参数:
+ - 参数1： ”abcdef“
+ - 参数2："b"
 - 返回:
 ```javascript 
 
