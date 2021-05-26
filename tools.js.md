@@ -13,15 +13,15 @@
 ```
 
 ### getPingMatchObjKey
-- 传递参数:
-  - 参数1： ”nihaoma“
-  - 参数2：来之zh.js文件的`zhKeysArray`格式如:
+- params:
+  - params1： ”nihaoma“
+  - params2：来之zh.js文件的`zhKeysArray`格式如:
     ```javascript
 
       ["chuang", "shuang", "zhuang", "chang", "cheng", "chong", "chuai"]
 
    ```
-- 返回:
+- return:
    ```javascript
 
       [
@@ -41,16 +41,16 @@
 
     ```
 ### getFullPingMatchObjKey
-#### 测试1：
-- 传递参数:
-  - 参数1： ”nihao“
-  - 参数2：来之本地localstorage 格式如:
+#### case 1：
+- params:
+  - params1： ”nihao“
+  - params2：来之本地localstorage 格式如:
     ```javascript
 
       ["__$lastClearTime","nihao"]
 
    ```
-- 返回:
+- return :
    ```javascript
 
       [
@@ -61,23 +61,23 @@
       ]
 
     ```
-#### 测试2：
-- 传递参数:
-  - 参数1： ”nihao“
-  - 参数2：来之本地localstorage 格式如:
+#### case2：
+- params:
+  - params1： ”nihao“
+  - params2：来之本地localstorage 格式如:
     ```javascript
 
       ["__$lastClearTime"]
    ```
-- 返回:
+- return:
    ````javascript
 
       []
 
    ```
 ### wrapStringSingleItem
-- 参数: "你"
-- 返回:
+- params: "你"
+- return:
 ```javascript
 
  `<span class="vue-keyboard-text-item"  tabindex="0">你</span>`
@@ -85,22 +85,22 @@
 ```
     
 ### splitStringToArray
-#### 测试1
-- 参数:"1"
-- 返回:
+#### case1
+- params:"1"
+- return:
 ```javascript
 
  `<span class="vue-keyboard-text-item"  tabindex="0">1</span>`
 
 ```
 
-#### 测试2
-- 参数:
+#### case2
+- params:
 ```html 
  4<img attr-img=""vue-keyboard-cn-emoji" class=" emoji-icon icon-wink" src="https://raw.githubusercontent.com/MTTTM/vue-keyboard-cn/main/src/dev/assets/images//person/6_wink.png" />1
 
 ```
-- 返回:
+- return:
  ```javascript
 
     [
@@ -110,9 +110,9 @@
 
 ]
 ```
-#### 测试3
-- 参数:"0\r\n2"
-- 返回:
+#### case 3
+- params:"0\r\n2"
+- return:
  ```javascript
 
     [
@@ -140,7 +140,37 @@ document.body.appendChild(wrap)
 - params: HTML DOM Div Object
 - return 3
 
-### labelStringRemoveLabel
-
 ### labelStringRemoveLabelExceptImg
+#### case 1
+- params :
+```html  
+
+<span class="vue-keyboard-text-item"  tabindex="0">0</span>
+
+ ```
+- return :0
+
+#### case 2:
+- params:
+
+```html
+<img attr-img=""vue-keyboard-cn-emoji" class=" emoji-icon icon-blush" src="https://raw.githubusercontent.com/MTTTM/vue-keyboard-cn/main/src/dev/assets/images//person/4_blush.png" />
+
+```
+
+- return 
+
+```html
+
+<img attr-img=""vue-keyboard-cn-emoji" class=" emoji-icon icon-blush" src="https://raw.githubusercontent.com/MTTTM/vue-keyboard-cn/main/src/dev/assets/images//person/4_blush.png" />
+
+```
+#### case 3:
+- params:
+
+```html
+ <br/>
+```
+- return:" "
+
 ### uuid
