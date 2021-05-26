@@ -124,6 +124,23 @@
 ```
 
 ### getElementIndexOnParent
+- case:
+
+```javascript
+let createChild=function(elementName="p"){
+    let t=document.createElement("div");
+    wrap.appendChild(t);
+}
+createChild("p");
+createChild("p");
+createChild("p");
+createChild("div");
+document.body.appendChild(wrap)
+```
+- params: HTML DOM Div Object
+- return 3
+
 ### labelStringRemoveLabel
+
 ### labelStringRemoveLabelExceptImg
 ### uuid
