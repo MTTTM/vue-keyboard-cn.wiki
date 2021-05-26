@@ -174,3 +174,12 @@ document.body.appendChild(wrap)
 - return:" "
 
 ### uuid
+- case：
+
+```javascript
+
+  let arr=Array.from(new Array(100).keys()).fill(uuid());//create an array length is 100 and fill it uuid();
+  retun new Set(arr).size === arr.length
+
+```
+- return :true
