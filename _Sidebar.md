@@ -10,3 +10,4 @@
 ## 测试用例
 * [tool.js](https://github.com/MTTTM/vue-keyboard-cn/wiki/tools.js)
 * [inputFilterRegx.js](https://github.com/MTTTM/vue-keyboard-cn/wiki/inputFilterRegx.js)
+* [lowercaseMemory.js](https://github.com/MTTTM/vue-keyboard-cn/wiki/lowercaseMemory.js)
