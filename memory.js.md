@@ -8,6 +8,7 @@
 ```javascript
         setItem{
          zh:"你好",
+         order:0
          key:"nihao"
      })
 ```
@@ -30,10 +31,12 @@
        localStorage.clear();
        setItem{
          zh:"你好",
+         order:0
          key:"nihao"
       });
      setItem{
          zh:"你好",
+         order:1,
          key:"nihao"
       });
 ```
@@ -47,7 +50,7 @@
 ```javascript
        {
          zh:"你好",
-         order:2
+         order:1
          key:"nihao"
       }
 ```
@@ -57,6 +60,7 @@
        localStorage.clear();
        setItem{
          zh:"你好",
+         order:0
          key:"nihao"
       });
      try{
@@ -70,6 +74,7 @@
 
       setItem{
          zh:"哈喽",
+         order:0,
          key:"halou"
       });
 
@@ -84,4 +89,121 @@
 
 ```javascript
        {}
+```
+
+### setPingying
+
+#### case 1:
+
+- preset:
+
+```javascript
+
+    localStorage.clear();
+    setPingying("nihao","你好")
+
+```
+- test
+```javascript
+    getItem("nihao")
+```
+- return 
+
+```javascript
+       {
+         zh:"你好",
+         order:0
+         key:"nihao"
+      }
+```
+#### case 2:
+
+- preset:
+
+```javascript
+
+    localStorage.clear();
+    setPingying("nihao","你好")
+   setPingying("nihao","你好")
+
+```
+- test
+```javascript
+    getItem("nihao")
+```
+- return 
+
+```javascript
+       {
+         zh:"你好",
+         order:1
+         key:"nihao"
+      }
+```
+
+#### case 3（字母长度超过20个，不记录）:
+
+- preset:
+
+```javascript
+
+    localStorage.clear();
+    setPingying("meilijiangongheguohahahah","美利坚共和国xx")
+
+```
+- test
+```javascript
+    getItem("meilijiangongheguohahahah")
+```
+- return 
+
+```javascript
+       {}
+```
+
+### matchHotPingying
+
+#### case 1:
+
+- preset:
+
+```javascript
+
+    localStorage.clear();
+     setPingying("nihao","你好")
+    setPingying("nihao","你好")
+    setPingying("nihao","拟好")
+    setPingying("nihao","拟好")
+   setPingying("nihao","拟好")
+   setPingying("nihao","你号")
+   setPingying("nihao","你号")
+   setPingying("nihao","你号")
+   setPingying("nihao","你号")
+   setPingying("nihao","(*´▽｀)ノノ")
+
+```
+- test
+```javascript
+    matchHotPingying("nihao")
+```
+- return 
+
+```javascript
+       [
+          {
+           zh:"你号",
+           order:3,
+           key:"nihao"
+        },
+          {
+           zh:"拟好",
+           order:2,
+           key:"nihao"
+        },
+        {
+           zh:"你好",
+           order:2,
+           key:"nihao"
+        },
+      ]
 ```
