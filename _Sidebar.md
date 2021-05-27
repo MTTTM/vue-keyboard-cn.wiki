@@ -12,3 +12,4 @@
 * [inputFilterRegx.js](https://github.com/MTTTM/vue-keyboard-cn/wiki/inputFilterRegx.js)
 * [lowercaseMemory.js](https://github.com/MTTTM/vue-keyboard-cn/wiki/lowercaseMemory.js)
 * [memory.js](https://github.com/MTTTM/vue-keyboard-cn/wiki/memory.js)
+* [cursor.js](https://github.com/MTTTM/vue-keyboard-cn/wiki/cursor.js)
