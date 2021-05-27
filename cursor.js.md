@@ -335,3 +335,29 @@ arr:[
     ]
 
 }
+
+### getNoCursorArr
+
+- params 1:
+
+```javascript
+  [
+   '<span class="vue-keyboard-text-item"  tabindex="0">1</span>',
+   '<span class="vue-keyboard-text-item"  tabindex="0">0</span>',
+   '<span class="vue-keyboard-text-item"  tabindex="0">9</span>',
+   '<span class="key-board-flash"></span>'
+   '<span class="vue-keyboard-text-item"  tabindex="0">9</span>',
+   
+ ]
+
+```
+
+- return 
+
+```javascript
+  [
+       '<span class="vue-keyboard-text-item"  tabindex="0">1</span>',
+       '<span class="vue-keyboard-text-item"  tabindex="0">0</span>',
+      '<span class="vue-keyboard-text-item"  tabindex="0">9</span>',
+      '<span class="vue-keyboard-text-item"  tabindex="0">9</span>',
+    ]
