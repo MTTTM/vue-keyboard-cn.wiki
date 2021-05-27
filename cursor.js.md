@@ -276,3 +276,62 @@ arr:[
 
 ```
 
+#### case 4:(点击”到达顶部按钮“)
+- params 1:
+
+```javascript
+  [
+   '<span class="vue-keyboard-text-item"  tabindex="0">1</span>',
+   '<span class="vue-keyboard-text-item"  tabindex="0">0</span>',
+   '<span class="vue-keyboard-text-item"  tabindex="0">9</span>',
+   '<span class="vue-keyboard-text-item"  tabindex="0">9</span>'，
+   '<span class="key-board-flash"></span>'
+ ]
+
+```
+- params 2:"top"
+- return 
+
+```javascript
+      {
+      index:0,
+      arr: [
+       '<span class="key-board-flash"></span>',
+       '<span class="vue-keyboard-text-item"  tabindex="0">1</span>',
+       '<span class="vue-keyboard-text-item"  tabindex="0">0</span>',
+      '<span class="vue-keyboard-text-item"  tabindex="0">9</span>',
+      '<span class="vue-keyboard-text-item"  tabindex="0">9</span>'
+    ]
+
+}
+
+#### case 6:(点击”到达底部按钮“)
+- params 1:
+
+```javascript
+  [
+   '<span class="vue-keyboard-text-item"  tabindex="0">1</span>',
+   '<span class="vue-keyboard-text-item"  tabindex="0">0</span>',
+   '<span class="vue-keyboard-text-item"  tabindex="0">9</span>',
+   '<span class="key-board-flash"></span>'
+   '<span class="vue-keyboard-text-item"  tabindex="0">9</span>',
+   
+ ]
+
+```
+- params 2:"bottom"
+- return 
+
+```javascript
+      {
+      index:4,
+      arr: [
+      
+       '<span class="vue-keyboard-text-item"  tabindex="0">1</span>',
+       '<span class="vue-keyboard-text-item"  tabindex="0">0</span>',
+      '<span class="vue-keyboard-text-item"  tabindex="0">9</span>',
+      '<span class="vue-keyboard-text-item"  tabindex="0">9</span>',
+       '<span class="key-board-flash"></span>',
+    ]
+
+}
