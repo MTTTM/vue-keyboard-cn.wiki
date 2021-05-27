@@ -162,3 +162,117 @@
 }
 
 ```
+
+### moveToFn
+
+#### case 1:(从后面往前移动一位光标)
+
+- params 1:
+
+```
+[
+'<span class="vue-keyboard-text-item"  tabindex="0">1</span>',
+'<span class="vue-keyboard-text-item"  tabindex="0">0</span>',
+'<span class="vue-keyboard-text-item"  tabindex="0">9</span>',
+'<span class="vue-keyboard-text-item"  tabindex="0">9</span>',
+'<span class="key-board-flash"></span>'
+]
+```
+- params 2:"left"
+
+- return :
+
+```
+{
+index:3,
+arr:[
+'<span class="vue-keyboard-text-item"  tabindex="0">1</span>',
+'<span class="vue-keyboard-text-item"  tabindex="0">0</span>',
+'<span class="vue-keyboard-text-item"  tabindex="0">9</span>',
+'<span class="key-board-flash"></span>'
+'<span class="vue-keyboard-text-item"  tabindex="0">9</span>',
+]
+}
+
+```
+
+
+#### case 2:(从后面往前移动一位光标,光标已经到第一个位置，再点击左按钮)
+
+- params 1:
+
+```
+[
+'<span class="key-board-flash"></span>'
+'<span class="vue-keyboard-text-item"  tabindex="0">1</span>',
+'<span class="vue-keyboard-text-item"  tabindex="0">0</span>',
+'<span class="vue-keyboard-text-item"  tabindex="0">9</span>',
+'<span class="vue-keyboard-text-item"  tabindex="0">9</span>',
+
+]
+```
+- params 2:"left"
+
+- return :
+
+```
+{}
+
+```
+
+
+#### case 3:(从左往右边移动一个位置光标)
+
+- params 1:
+
+```
+[
+'<span class="vue-keyboard-text-item"  tabindex="0">1</span>',
+'<span class="key-board-flash"></span>'，
+'<span class="vue-keyboard-text-item"  tabindex="0">0</span>',
+'<span class="vue-keyboard-text-item"  tabindex="0">9</span>',
+'<span class="vue-keyboard-text-item"  tabindex="0">9</span>',
+
+]
+```
+- params 2:"right"
+
+- return :
+
+```
+{
+index:2,
+arr:[
+'<span class="vue-keyboard-text-item"  tabindex="0">1</span>',
+'<span class="vue-keyboard-text-item"  tabindex="0">0</span>',
+'<span class="key-board-flash"></span>',
+'<span class="vue-keyboard-text-item"  tabindex="0">9</span>',
+'<span class="vue-keyboard-text-item"  tabindex="0">9</span>',
+]
+}
+
+```
+
+#### case 4:(光标已经到最后，依旧点击右按钮)
+
+- params 1:
+
+```
+[
+'<span class="vue-keyboard-text-item"  tabindex="0">1</span>',
+'<span class="vue-keyboard-text-item"  tabindex="0">0</span>',
+'<span class="vue-keyboard-text-item"  tabindex="0">9</span>',
+'<span class="vue-keyboard-text-item"  tabindex="0">9</span>',
+'<span class="key-board-flash"></span>'，
+
+]
+```
+- params 2:"right"
+
+- return :
+
+```
+{}
+
+```
+
