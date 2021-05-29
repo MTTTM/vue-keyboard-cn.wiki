@@ -127,5 +127,3 @@ document.querySelector(".key-board-box").style.display === "none";
 ```
 - return true
 
-### 中文拼音输入
-
