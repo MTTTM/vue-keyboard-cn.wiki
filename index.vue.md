@@ -47,7 +47,7 @@ type: "mix",
 ```
 - return true
 
-### test 3:
+### test 3: (禁止回车键，时候，点击回车键，键盘隐藏)
 
 ```javascript
 
