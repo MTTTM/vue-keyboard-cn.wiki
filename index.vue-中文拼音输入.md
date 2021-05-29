@@ -6,7 +6,7 @@
 
 ```javascript
 
- await document.querySeletor(".key-board-btn-Q").trigger("key-board-btn-Q")
+ await document.querySeletor(".key-board-btn-Q").trigger("click")
 ```
 - test
 
@@ -26,7 +26,7 @@
 
 ```javascript
 
- await document.querySeletor(".key-board-btn-delete").trigger("key-board-btn-Q")
+ await document.querySeletor(".key-board-btn-delete").trigger("click")
 ```
 - test
 
@@ -45,7 +45,7 @@
 
 ```javascript
 
- await document.querySeletor(".key-board-btn-W").trigger("key-board-btn-Q")
+ await document.querySeletor(".key-board-btn-W").trigger("click")
 ```
 - test
 
@@ -66,7 +66,7 @@
   [root.vm].$on(EventKeys["vue-keyboard-cn-append-item"],data=>{
    await [root.vm].wrapper.setData({ foo: data })
  })
- await document.querySeletor(".key-board-btn-enter").trigger("key-board-btn-Q")
+ await document.querySeletor(".key-board-btn-enter").trigger("click")
 
 ```
 - test
