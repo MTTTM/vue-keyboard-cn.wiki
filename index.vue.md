@@ -60,7 +60,7 @@ document.querySelector(".key-board-box").style.display === "none";
 
 ## 键盘功能测试
 
-###大小写键盘点击测试
+### 大小写键盘点击测试
 
 #### test1：(大写转小写）:
 
@@ -126,4 +126,6 @@ document.querySelector(".key-board-box").style.display === "none";
 
 ```
 - return true
+
+### 中文拼音输入
 
