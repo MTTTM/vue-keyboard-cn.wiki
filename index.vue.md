@@ -47,7 +47,7 @@ type: "mix",
 ```
 - return true
 
-### test 3: (禁止回车键，时候，点击回车键，键盘隐藏)
+#### test 3: (禁止回车键，时候，点击回车键，键盘隐藏)
 
 ```javascript
 
@@ -58,5 +58,72 @@ document.querySelector(".key-board-box").style.display === "none";
 
 - return true
 
+## 键盘功能测试
 
+###大小写键盘点击测试
+
+#### test1：(大写转小写）:
+
+```javascript
+
+  await  document.querySelector(".key-board-btn-changeCapital").trigger("click");
+  document.querySelector(".key-board-btn-Q .span-text").innertText==="q";
+
+```
+- return true
+
+#### test2：(小写转大写，第二次点击）:
+
+```javascript
+
+  await  document.querySelector(".key-board-btn-changeCapital").trigger("click");
+  document.querySelector(".key-board-btn-Q .span-text").innertText==="Q";
+
+```
+- return true
+
+### 中文键盘 切换 符号按键
+
+#### test1：中文键盘切换到”中文符号“
+
+```javascript
+
+  await  document.querySelector(".key-board-btn-symbol").trigger("click");
+  document.querySelectorAll(".key-board-btn-【").length==1;
+
+```
+- return true
+
+#### test2：中文符号键盘”返回键“测试
+
+```javascript
+
+  await  document.querySelector(".key-board-btn-back").trigger("click");
+  document.querySelectorAll(".key-board-btn-symbol").length==1;
+
+```
+- return true
+
+
+### 中文键盘 切换 数字键盘
+
+#### test1：中文键盘切换到”中文符号“
+
+```javascript
+
+  await  document.querySelector(".key-board-btn-changeNumber").trigger("click");
+  document.querySelectorAll(".key-board-btn-%").length==1;
+
+```
+- return true
+
+#### test2：数组键盘“返回键”测试
+
+```javascript
+
+  await  document.querySelector(".key-board-btn-back").trigger("click");
+  document.querySelectorAll(".key-board-btn-symbol").length==1;
+
+```
+- return true
 
