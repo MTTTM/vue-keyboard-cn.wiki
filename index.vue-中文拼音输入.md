@@ -84,7 +84,7 @@
 
 ```javascript
 
- await document.querySeletor(".key-board-btn-W").trigger("key-board-btn-E")
+ await document.querySeletor(".key-board-btn-E").trigger("click")
 ```
 - test
 
