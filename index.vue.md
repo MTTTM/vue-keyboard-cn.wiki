@@ -14,7 +14,9 @@ document.querySelector(".key-board-box").style.display === ""
 
 ### 受到input获取焦点事件
 - preset
-```
+
+```javascript
+
  let data={
 allowEnter: false,
 canSwitchOtherBoard: false,
@@ -25,24 +27,33 @@ tmpValueNoFlash: "4w000000000102",
 type: "mix",
 }
  this.$root.$on(EventKeys["vue-keyboard-cn-focus"],data)
+
 ```
 #### test 1:
-````
+
+```javascript
+
  document.querySelectorAll('.key-board-btn-Q').length==1
+
 ```
 - return true
 
 #### test 2:
-```
+
+```javascript
+
  document.querySelector(".key-board-box-item-curr-text").innerText===”中“
+
 ```
 - return true
 
 ### test 3:
 
-```
+```javascript
+
  document.querySelector(".key-board-btn-enter").trigger("click")
 document.querySelector(".key-board-box").style.display === "none";
+
 ``` 
 
 - return true
