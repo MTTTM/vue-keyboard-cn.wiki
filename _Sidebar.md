@@ -14,3 +14,5 @@
 * [memory.js](https://github.com/MTTTM/vue-keyboard-cn/wiki/memory.js)
 * [cursor.js](https://github.com/MTTTM/vue-keyboard-cn/wiki/cursor.js)
 * [copyPaste.js](https://github.com/MTTTM/vue-keyboard-cn/wiki/copyPaste.js)
+* [index.vue 基本测试](https://github.com/MTTTM/vue-keyboard-cn/wiki/index.vue)
+* [index.vue 中文拼音测试](https://github.com/MTTTM/vue-keyboard-cn/wiki/index.vue)
