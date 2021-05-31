@@ -90,7 +90,7 @@
 - return:
 ```javascript
 
- `<span class="vue-keyboard-text-item"  tabindex="0">1</span>`
+ [`<span class="vue-keyboard-text-item"  tabindex="0">1</span>`]
 
 ```
 
