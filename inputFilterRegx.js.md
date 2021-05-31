@@ -12,7 +12,7 @@
 
 #### case 3:
 
-- params:1.20
+- params:"1.20"
 - return true
 
 #### case 4:
@@ -48,7 +48,7 @@
 - return true
 
 #### case 3:
-- params:"你好."
+- params:"你·好"
 - return true
 
 #### case 3:
