@@ -7,9 +7,9 @@ ky-input它（下面都用它替代）的作用是替代原生的html的input或
 - 这个不仅控制显示对应的键盘，而且限制输入
 - 如果限制输入的内容和你的不一样，可以使用regx，它会优先type来做内容输入
 - int
-- float
-- cn
-- en
+- float 
+- cn   支持中文和中文符号·
+- en   支持英文大小写字母
 
 ## props
 - type 
