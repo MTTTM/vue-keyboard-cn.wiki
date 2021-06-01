@@ -4,65 +4,11 @@
 
 ### setItem && getItem:
 
-#### case 1 
-```javascript
-        setItem{
-         zh:"你好",
-         order:0
-         key:"nihao"
-     })
-```
-- test
 
-```javascript
-    getItem("nihao")
-```
-
-- return 
-```javascript
-       {
-         zh:"你好",
-         order:0
-         key:"nihao"
-      }
-```
-#### case 2:
+#### case 1 （清理超过七天，order还是为0的热词）:
 ```javascript
        localStorage.clear();
-       setItem{
-         zh:"你好",
-         order:0
-         key:"nihao"
-      });
-     setItem{
-         zh:"你好",
-         order:1,
-         key:"nihao"
-      });
-```
-- test
-
-```javascript
-    getItem("nihao")
-```
-
-- return 
-```javascript
-       {
-         zh:"你好",
-         order:1
-         key:"nihao"
-      }
-```
-
-#### case 3 （清理超过七天，order还是为0的热词）:
-```javascript
-       localStorage.clear();
-       setItem{
-         zh:"你好",
-         order:0
-         key:"nihao"
-      });
+ setPingying("nihao","你好")
      try{
        let t= localStorage.getItem("vue-keyboard-cn-store");
        let parseJons=JSON.parse(t);
