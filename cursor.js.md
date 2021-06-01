@@ -276,6 +276,7 @@ arr:[
 ```
 
 #### case 5 :(点击”到达顶部按钮“)
+
 - params 1:
 
 ```javascript
@@ -304,7 +305,9 @@ arr:[
 
 }
 
+
 #### case 6:(点击”到达底部按钮“)
+
 - params 1:
 
 ```javascript
