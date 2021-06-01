@@ -339,6 +339,7 @@ arr:[
     ]
 
 }
+```
 
 ### getNoCursorArr
 
@@ -365,3 +366,4 @@ arr:[
       '<span class="vue-keyboard-text-item"  tabindex="0">9</span>',
       '<span class="vue-keyboard-text-item"  tabindex="0">9</span>',
     ]
+```
