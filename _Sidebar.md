@@ -15,5 +15,6 @@
 * [cursor.js](https://github.com/MTTTM/vue-keyboard-cn/wiki/cursor.js)
 * [copyPaste.js](https://github.com/MTTTM/vue-keyboard-cn/wiki/copyPaste.js)
 * [index.vue 打开不同类型键盘](https://github.com/MTTTM/vue-keyboard-cn/wiki/index.vue-%E8%B0%83%E7%94%A8%E4%B8%8D%E5%90%8C%E7%B1%BB%E5%9E%8B%E7%9A%84%E9%94%AE%E7%9B%98)
+* [index.vue 顶部切换](https://github.com/MTTTM/vue-keyboard-cn/wiki/index.vue-%E9%A1%B6%E9%83%A8tab%E5%88%87%E6%8D%A2)
 * [index.vue 基本测试](https://github.com/MTTTM/vue-keyboard-cn/wiki/index.vue)
 * [index.vue 中文拼音测试](https://github.com/MTTTM/vue-keyboard-cn/wiki/index.vue-%E4%B8%AD%E6%96%87%E6%8B%BC%E9%9F%B3%E8%BE%93%E5%85%A5)
