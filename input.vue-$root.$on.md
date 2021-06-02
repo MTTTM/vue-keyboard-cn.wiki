@@ -44,7 +44,7 @@ document.querySelector(".vue-keyboard-input-text").innerHTML==``
 
 ## float类型input
 
-#### case 1: 有效整数
+#### case 1: 整数
 
 - preset
 
