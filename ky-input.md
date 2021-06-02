@@ -18,7 +18,7 @@ ky-input它（下面都用它替代）的作用是替代原生的html的input或
 - allowEnter 是否允许输入换行，默认：否
 - keyBoard  key-board vnode  可输入的键盘ref，默认null，如果不设置的话，会触发其他key-board，如果有多个key-board，会触发多个key-board显示(这好像有问题!)
 - canSwitchOtherBoard 能否切换其他键盘，默认 true
-- showZh 目前没有用到（应该会被抛弃）
+- inputLang 使用什么语言输入法[cn|en],只有type为mix时候才有效
 
 ## v-model
  - 绑定的值，字符串或者数字
