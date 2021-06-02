@@ -19,7 +19,7 @@ let data={
    showZh: true,
    tmpValueNoFlash: "4w000000000102",
    type: "mix",
-   inputLang:"en"
+   inputLang:"en",//切换为英文输入法
 }
  this.$root.$on(EventKeys["vue-keyboard-cn-focus"],data)
 
@@ -56,7 +56,7 @@ let data={
    showZh: true,
    tmpValueNoFlash: "4w000000000102",
    type: "mix",
-   inputLang:"en"
+   inputLang:"en"//切换为英文输入法
 }
  this.$root.$on(EventKeys["vue-keyboard-cn-focus"],data)
 
