@@ -1,0 +1,186 @@
+# input.vue 接收事件
+
+## int类型input
+
+#### case 1: 有效整数
+
+- preset
+
+```javascript
+
+let intValue="";
+<ky-input v-model="intValue" type="int" /> 
+this.$root.$emit(EventKeys["vue-keyboard-cn-append-item"],1);
+
+```
+- test
+
+```javascript
+document.querySelector(".vue-keyboard-input-text").innerHTML==`<span class="vue-keyboard-text-item" tabindex="0">1</span>`
+
+```
+- return true
+
+
+
+#### case 2: 接收浮动数字
+
+- preset
+
+```javascript
+ let intValue="";
+<ky-input v-model="intValue" type="int" /> 
+this.$root.$emit(EventKeys["vue-keyboard-cn-append-item"],1.1);
+
+```
+- test
+
+```javascript
+document.querySelector(".vue-keyboard-input-text").innerHTML==``
+
+```
+- return true
+
+
+## float类型input
+
+#### case 1: 有效整数
+
+- preset
+
+```javascript
+
+let intValue="";
+<ky-input v-model="intValue" type="int" /> 
+this.$root.$emit(EventKeys["vue-keyboard-cn-append-item"],1);
+
+```
+- test
+
+```javascript
+document.querySelector(".vue-keyboard-input-text").innerHTML==``
+
+```
+- return true
+
+
+
+#### case 2: 接收浮动数字
+
+- preset
+
+```javascript
+ let intValue="";
+<ky-input v-model="intValue" type="int" /> 
+this.$root.$emit(EventKeys["vue-keyboard-cn-append-item"],1.12);
+
+```
+- test
+
+```javascript
+document.querySelector(".vue-keyboard-input-text").innerHTML==`<span class="vue-keyboard-text-item" tabindex="0">1.12</span>`
+
+```
+- return true
+
+
+
+
+## cn类型input
+
+#### case 1: 有效整数，可输入
+
+- preset
+
+```javascript
+
+let intValue="";
+<ky-input v-model="intValue" type="int" /> 
+this.$root.$emit(EventKeys["vue-keyboard-cn-append-item"],"你");
+
+```
+- test
+
+```javascript
+document.querySelector(".vue-keyboard-input-text").innerHTML==`<span class="vue-keyboard-text-item" tabindex="0">你</span>`
+
+```
+- return true
+
+
+
+#### case 2: 带中文·符号，可输入
+
+- preset
+
+```javascript
+ let intValue="";
+<ky-input v-model="intValue" type="int" /> 
+this.$root.$emit(EventKeys["vue-keyboard-cn-append-item"],"你·你");
+
+```
+- test
+
+```javascript
+document.querySelector(".vue-keyboard-input-text").innerHTML==`<span class="vue-keyboard-text-item" tabindex="0">你·你</span>`
+
+```
+- return true
+
+
+#### case 2: 带中文其他符号（无法输入）
+
+- preset
+
+```javascript
+ let intValue="";
+<ky-input v-model="intValue" type="int" /> 
+this.$root.$emit(EventKeys["vue-keyboard-cn-append-item"],"，");
+
+```
+- test
+
+```javascript
+document.querySelector(".vue-keyboard-input-text").innerHTML==``
+
+```
+- return true
+
+
+
+#### case 2: 带中文·符号，可输入
+
+- preset
+
+```javascript
+ let intValue="";
+<ky-input v-model="intValue" type="int" /> 
+this.$root.$emit(EventKeys["vue-keyboard-cn-append-item"],"你·你");
+
+```
+- test
+
+```javascript
+document.querySelector(".vue-keyboard-input-text").innerHTML==`<span class="vue-keyboard-text-item" tabindex="0">你·你</span>`
+
+```
+- return true
+
+
+#### case 2: 带中文其他符号（无法输入）
+
+- preset
+
+```javascript
+ let intValue="";
+<ky-input v-model="intValue" type="int" /> 
+this.$root.$emit(EventKeys["vue-keyboard-cn-append-item"],"，");
+
+```
+- test
+
+```javascript
+document.querySelector(".vue-keyboard-input-text").innerHTML==``
+
+```
+- return true
