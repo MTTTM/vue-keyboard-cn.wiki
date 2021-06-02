@@ -95,7 +95,7 @@ document.querySelector(".vue-keyboard-input-text").innerHTML==`<span class="vue-
 ```javascript
 
 let intValue="";
-<ky-input v-model="intValue" type="int" /> 
+<ky-input v-model="intValue" type="cn" /> 
 this.$root.$emit(EventKeys["vue-keyboard-cn-append-item"],"你");
 
 ```
@@ -115,7 +115,7 @@ document.querySelector(".vue-keyboard-input-text").innerHTML==`<span class="vue-
 
 ```javascript
  let intValue="";
-<ky-input v-model="intValue" type="int" /> 
+<ky-input v-model="intValue" type="cn" /> 
 this.$root.$emit(EventKeys["vue-keyboard-cn-append-item"],"你·你");
 
 ```
@@ -128,13 +128,13 @@ document.querySelector(".vue-keyboard-input-text").innerHTML==`<span class="vue-
 - return true
 
 
-#### case 2: 带中文其他符号（无法输入）
+#### case 3: 带中文其他符号（无法输入）
 
 - preset
 
 ```javascript
  let intValue="";
-<ky-input v-model="intValue" type="int" /> 
+<ky-input v-model="intValue" type="cn" /> 
 this.$root.$emit(EventKeys["vue-keyboard-cn-append-item"],"，");
 
 ```
@@ -146,35 +146,56 @@ document.querySelector(".vue-keyboard-input-text").innerHTML==``
 ```
 - return true
 
+## en类型input
 
-
-#### case 2: 带中文·符号，可输入
+#### case 1: 有效字母，可输入
 
 - preset
 
 ```javascript
- let intValue="";
-<ky-input v-model="intValue" type="int" /> 
-this.$root.$emit(EventKeys["vue-keyboard-cn-append-item"],"你·你");
+
+let intValue="";
+<ky-input v-model="intValue" type="en" /> 
+this.$root.$emit(EventKeys["vue-keyboard-cn-append-item"],"z");
 
 ```
 - test
 
 ```javascript
-document.querySelector(".vue-keyboard-input-text").innerHTML==`<span class="vue-keyboard-text-item" tabindex="0">你·你</span>`
+document.querySelector(".vue-keyboard-input-text").innerHTML==`<span class="vue-keyboard-text-item" tabindex="0">z</span>`
 
 ```
 - return true
 
 
-#### case 2: 带中文其他符号（无法输入）
+
+#### case 2: 大写（可输入）
 
 - preset
 
 ```javascript
  let intValue="";
-<ky-input v-model="intValue" type="int" /> 
-this.$root.$emit(EventKeys["vue-keyboard-cn-append-item"],"，");
+<ky-input v-model="intValue" type="en" /> 
+this.$root.$emit(EventKeys["vue-keyboard-cn-append-item"],"Z");
+
+```
+- test
+
+```javascript
+document.querySelector(".vue-keyboard-input-text").innerHTML==`<span class="vue-keyboard-text-item" tabindex="0">Z</span>`
+
+```
+- return true
+
+
+#### case 3: 带英文符号（无法输入）
+
+- preset
+
+```javascript
+ let intValue="";
+<ky-input v-model="intValue" type="en" /> 
+this.$root.$emit(EventKeys["vue-keyboard-cn-append-item"],",");
 
 ```
 - test
@@ -184,3 +205,4 @@ document.querySelector(".vue-keyboard-input-text").innerHTML==``
 
 ```
 - return true
+
