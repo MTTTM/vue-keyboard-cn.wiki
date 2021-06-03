@@ -10,6 +10,7 @@ ky-input它（下面都用它替代）的作用是替代原生的html的input或
 - float 
 - cn   支持中文和中文符号·
 - en   支持英文大小写字母
+- mix 可输入任何值，包括表情
 
 ## props
 - type 
