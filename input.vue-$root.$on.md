@@ -42,6 +42,33 @@ document.querySelector(".vue-keyboard-input-text").innerHTML==``
 - return true
 
 
+
+#### case 3: 自定义规则
+
+- preset
+
+```javascript
+
+let intValue="";
+  <ky-input
+      v-model="value1"
+      :regx="/^[\d%+-/]+$/gi"
+      type="int"
+      @submit="submitFn"
+      class="hahahha"
+    />
+this.$root.$emit(EventKeys["vue-keyboard-cn-append-item"],"%");
+
+```
+- test
+
+```javascript
+document.querySelector(".vue-keyboard-input-text").innerHTML==`<span class="vue-keyboard-text-item" tabindex="0">%</span>`
+
+```
+- return true
+
+
 ## float类型input
 
 #### case 1: 整数
