@@ -8,7 +8,7 @@
 #### case 2:
 
 - params:1.1
-- return false
+- return true 可以输入小数个数小于默认2的小数
 
 #### case 3:
 
@@ -19,9 +19,15 @@
 
 - params 
 
-  - param1:1.1
-  - params2:1
+  - param1:1.123
+- return false  小数个数超过默认2
 
+#### case 5:
+
+- params 
+
+  - param1:1.123
+  - params2:3
 - return true
 
 ### int
