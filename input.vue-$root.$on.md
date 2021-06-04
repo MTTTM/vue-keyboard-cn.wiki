@@ -39,7 +39,7 @@ this.$root.$emit(EventKeys["vue-keyboard-cn-append-item"],1.1);
 document.querySelector(".vue-keyboard-input-text").innerHTML==``
 
 ```
-- return true
+- return false 
 
 
 
@@ -85,10 +85,10 @@ this.$root.$emit(EventKeys["vue-keyboard-cn-append-item"],1);
 - test
 
 ```javascript
-document.querySelector(".vue-keyboard-input-text").innerHTML==``
+document.querySelector(".vue-keyboard-input-text").innerHTML==`1`
 
 ```
-- return true
+- return true  （是运行输入整数的，因为1.12这样的小数也是分别由用户输入"1",".","1","2"的）
 
 
 
@@ -109,6 +109,24 @@ document.querySelector(".vue-keyboard-input-text").innerHTML==`<span class="vue-
 
 ```
 - return true
+
+#### case 2: 接收浮动数字 大于默认小数个数
+
+- preset
+
+```javascript
+ let intValue="";
+<ky-input v-model="intValue" type="int" /> 
+this.$root.$emit(EventKeys["vue-keyboard-cn-append-item"],1.123);
+
+```
+- test
+
+```javascript
+document.querySelector(".vue-keyboard-input-text").innerHTML==`<span class="vue-keyboard-text-item" tabindex="0">1.123</span>`
+
+```
+- return false  不允许输入超过限制长度的小数
 
 
 
