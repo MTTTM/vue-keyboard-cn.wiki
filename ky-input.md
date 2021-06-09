@@ -20,6 +20,7 @@ ky-input它（下面都用它替代）的作用是替代原生的html的input或
 - keyBoard  key-board vnode  可输入的键盘ref，默认null，如果不设置的话，会触发其他key-board，如果有多个key-board，会触发多个key-board显示(这好像有问题!)
 - canSwitchOtherBoard 能否切换其他键盘，默认 true
 - inputLang 使用什么语言输入法[cn|en],只有type为mix时候才有效
+- showFixedInput  是否显示固定在键盘底部的输入框，默认否
 
 ## v-model
  - 绑定的值，字符串或者数字
@@ -35,3 +36,31 @@ ky-input它（下面都用它替代）的作用是替代原生的html的input或
 - 包含el和value
 - el 是input的html对象
 - value是当前input的值
+
+
+
+## event @input 输入事件
+
+### event @input params
+- 对象类型
+- 包含el和value
+- el 是input的html对象
+- value是当前input的值
+
+## event @blur 失去焦点
+
+### event @blur params
+- 对象类型
+- 包含el和value
+- el 是input的html对象
+- value是当前input的值
+
+
+## event @focus 失去焦点
+
+### event @focus params
+- 对象类型
+- 包含el和value
+- el 是input的html对象
+- value是当前input的值
+
