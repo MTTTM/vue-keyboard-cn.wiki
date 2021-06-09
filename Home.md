@@ -1,16 +1,16 @@
 Welcome to the vue-keyboard-cn wiki!
 
-### demo show
+# demo show
 
-#### cn input || en input 
+# cn input || en input 
 ![](https://raw.githubusercontent.com/MTTTM/vue-keyboard-cn/main/demo/imgs/005.png)
 ![](https://raw.githubusercontent.com/MTTTM/vue-keyboard-cn/main/demo/imgs/001.png)
 
-#### number input
+# number input
 ![](https://raw.githubusercontent.com/MTTTM/vue-keyboard-cn/main/demo/imgs/004.png)
 
-#### emoji input
+# emoji input
 ![](https://raw.githubusercontent.com/MTTTM/vue-keyboard-cn/main/demo/imgs/002.png)
 
-#### copy
+# copy
 ![](https://raw.githubusercontent.com/MTTTM/vue-keyboard-cn/main/demo/imgs/002.png)
