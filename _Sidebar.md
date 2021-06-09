@@ -21,3 +21,4 @@
 * [index.vue 禁止mix类型input切换默认输入法](https://github.com/MTTTM/vue-keyboard-cn/wiki/index.vue-props-disabledInputUpdateMixKeyBoardLang)
 * [input.vue props](https://github.com/MTTTM/vue-keyboard-cn/wiki/input.vue--props)
 * [input.vue 内容输入事件](https://github.com/MTTTM/vue-keyboard-cn/wiki/input.vue-$root.$on)
+* [input 获取焦点 失去焦点](https://github.com/MTTTM/vue-keyboard-cn/wiki/input--%E5%9F%BA%E6%9C%AC%E4%BA%8B%E4%BB%B6)
