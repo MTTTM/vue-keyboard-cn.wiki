@@ -13,4 +13,4 @@ Welcome to the vue-keyboard-cn wiki!
 ![](https://raw.githubusercontent.com/MTTTM/vue-keyboard-cn/main/demo/imgs/002.png)
 
 # copy
-![](https://raw.githubusercontent.com/MTTTM/vue-keyboard-cn/main/demo/imgs/002.png)
+![](https://raw.githubusercontent.com/MTTTM/vue-keyboard-cn/main/demo/imgs/003.png)
