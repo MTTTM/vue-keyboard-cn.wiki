@@ -12,7 +12,7 @@
    enMap:[],
    enSymbolMap: [],
    numberMap: [],
- cnSymbolMap: [
+   cnSymbolMap: [
     [
       {
         text: "【"
@@ -33,6 +33,22 @@
 }
 
 ```
+- 说明
+
+```
+ - props keyBoardMaps是对象类型
+ - 必须包含指定key,不可以多或少:cnMap,enMap,cnSymbolMap, enSymbolMap,numberMap
+ - keyBoardMaps对象的子元素是二维数组，二维数组的字元素表示键盘的一行键盘
+
+```
+
+### 二维数组的字元素说明
+
+- text 键盘显示的文字
+-  hideText 不显示text
+- isBigBtn 键盘上面显示宽体键盘
+- operate 功能性函数,必须为其中一个["delete","back","noThing"]
+- classString 按键样式名字
 
 
 ## event
