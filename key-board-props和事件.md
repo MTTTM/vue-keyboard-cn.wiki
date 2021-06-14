@@ -1,8 +1,9 @@
 
 ## props 
-- emojiMap 表情包 
+- emojiMap 表情包，如果不传递就不显示顶部tab表情选项
 - disabledInputUpdateMixKeyBoardLang 禁用input更改 输入法的语言类型(input 的type 为mix时候有效)，默认不禁用
 - keyBoardMaps 自定义的键盘按键配置，默认undefined
+- hideHead 隐藏顶部tab前三个元素(键盘选项，表情选项，控制器选项)，默认否
 
 
 ## props keyBoardMaps
