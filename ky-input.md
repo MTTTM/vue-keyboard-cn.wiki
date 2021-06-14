@@ -22,6 +22,7 @@ ky-input它（下面都用它替代）的作用是替代原生的html的input或
 - inputLang 使用什么语言输入法[cn|en],只有type为mix时候才有效
 - showFixedInput  是否显示固定在键盘底部的输入框，默认否
 - placeholder 内容为空时候的占位字，默认为空
+- docBodyAutoScroll 是否触发body滚动，让input进入可视区，默认true
 
 ## v-model
  - 绑定的值，字符串或者数字
