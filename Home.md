@@ -1,16 +1,9 @@
 Welcome to the vue-keyboard-cn wiki!
 
-# demo show
+# 说明
 
-# cn input || en input 
-![](https://raw.githubusercontent.com/MTTTM/vue-keyboard-cn/main/demo/imgs/005.png)
-![](https://raw.githubusercontent.com/MTTTM/vue-keyboard-cn/main/demo/imgs/001.png)
+- 提供手机端自定义键盘
+- 提供手机端自定义输入框
+- 两个组件必须配合使用，使用原生input无效
 
-# number input
-![](https://raw.githubusercontent.com/MTTTM/vue-keyboard-cn/main/demo/imgs/004.png)
 
-# emoji input
-![](https://raw.githubusercontent.com/MTTTM/vue-keyboard-cn/main/demo/imgs/002.png)
-
-# copy
-![](https://raw.githubusercontent.com/MTTTM/vue-keyboard-cn/main/demo/imgs/003.png)
